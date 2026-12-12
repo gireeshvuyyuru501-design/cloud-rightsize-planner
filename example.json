@@ -1,0 +1,20 @@
+{
+  "hours": 730,
+  "margin": 0.25,
+  "peak_cores": 2.7,
+  "current": "large",
+  "catalog": {
+    "small": [
+      2,
+      0.09
+    ],
+    "medium": [
+      4,
+      0.18
+    ],
+    "large": [
+      8,
+      0.35
+    ]
+  }
+}
